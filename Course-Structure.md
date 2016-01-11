@@ -8,27 +8,26 @@
 </thead>
 <tbody>
 <tr class="active">
-<td colspan=3>:mortar_board: Day01: Introduces VB.net to the students and creates an awareness among them about the technology. This is to establish the basic knowledge of VB and its fundamentals as applied to automation</td>
+<td colspan=3>:mortar_board: Day01: Introduces VB.net to the students and creates an awareness among them about the technology. This is to establish the basic knowledge of VB and its fundamentals.</td>
 </tr>
 <tr><td>Introduction to VB</td><td>Why VB.net ? whats there to learn in it ? and how can it help us do some quick code on automation. Basics of programming, what does it consists of and significance of how we have divided the session</td><td>Lecture</td></tr>
 <tr><td>Getting started with Visual Studio</td><td>Getting started with Visual Studio and its elements, Understanding projects and how to work with the folder structures. Modules and where to write the first lines of code</td><td>Lecture</td></tr>
 
 <tr><td>Variables & constants in VB</td><td>How is data handled in Visual Basic? what are the different types of variables in VB.net</td><td>Demonstration</td></tr>
 
-<tr><td>Object type variables in VB</td><td>Object type variables are the ones that deserve special attention, they differ in how they are declared and how they are used.</td><td>Demonstration</td></tr>
+<tr><td>Object type variables in VB</td><td>Object type variables(Arrays and Collections) are the ones that deserve special attention, they differ in how they are declared and how they are used.</td><td>Demonstration</td></tr>
 
+<td colspan=3>:mortar_board: Day02: Building upon the knowledge of Day 1, we move forward to writing some logic and </td>
 <tr><td>Functions and subroutines in VB</td><td>How functions are declared and called. How one can use multiple parameters in functions</td><td>Demonstration</td></tr>
 
-<tr><td>Logic blocks in VB</td><td>How to form logic blocks in VB, if structures, loops, switch statements, exit statements</td><td>Demonstration</td></tr>
+<tr><td>Logic blocks in VB</td><td>How to form logic blocks in VB, if structures, loops, Select statements, exit statements</td><td>Demonstration</td></tr>
 
 <tr><td>Access specifiers/ security and scope of variables</td><td>How to work with access specifiers and restrict code access for better modularization</td><td>Demonstration</td></tr>
-
-<tr><td>Collections in VB</td><td>Collections are avidly used in automation and such that knowing collections to the depth always helps in making automation</td><td>Demonstration</td></tr>
 
 <tr><td>Exercise on VB fundamentals</td><td>An exercise involving the fundamentals of VB and collections, and how to operate on collections</td><td>Hands on</td></tr>
 
 <tr class="active">
-<td colspan=3>:mortar_board: Day02: Takes up OOP in VB.net and teaches the design patterns that are involved in VB.NET and similar what can be applied in automation object model of CATIA,Also covers working with the GUI of VB.net</td>
+<td colspan=3>:mortar_board: Day03: Takes up OOP in VB.net ,Also covers working with the GUI of VB.net</td>
 </tr>
 
 <tr><td>OOP and inheritance in VB</td>
