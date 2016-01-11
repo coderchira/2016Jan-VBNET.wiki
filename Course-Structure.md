@@ -17,7 +17,7 @@
 
 <tr><td>Object type variables in VB</td><td>Object type variables(Arrays and Collections) are the ones that deserve special attention, they differ in how they are declared and how they are used.</td><td>Demonstration</td></tr>
 
-<td colspan=3>:mortar_board: Day02: Building upon the knowledge of Day 1, we move forward to writing some logic and </td>
+<td colspan=3>:mortar_board: Day02: Building upon the knowledge of Day 1, we move forward to writing some logic and practice together </td>
 <tr><td>Functions and subroutines in VB</td><td>How functions are declared and called. How one can use multiple parameters in functions</td><td>Demonstration</td></tr>
 
 <tr><td>Logic blocks in VB</td><td>How to form logic blocks in VB, if structures, loops, Select statements, exit statements</td><td>Demonstration</td></tr>
